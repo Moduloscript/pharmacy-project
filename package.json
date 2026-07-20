@@ -15,14 +15,14 @@
 	},
 	"packageManager": "pnpm@9.3.0",
 	"dependencies": {
-		"bullmq": "^4.15.4",
+		"bullmq": "^5.80.9",
 		"@repo/database": "workspace:*"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4",
 		"@repo/tsconfig": "workspace:*",
 		"@types/node": "^22.13.5",
-		"dotenv": "^16.4.7",
+		"dotenv": "^17.4.2",
 		"dotenv-cli": "^8.0.0",
 		"ngrok": "5.0.0-beta.2",
 		"tsx": "^4.20.5",
